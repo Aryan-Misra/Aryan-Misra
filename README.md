@@ -13,7 +13,7 @@ I work on machine learning for audio, high-performance computing, and data scien
 | **AI-Generated Harmony Arrangement** | Builds 4-part harmonies from a lead vocal. A dynamic program chooses the voicings, and each part is rendered in my own voice. | Python, dynamic programming | [vocal-production-pipeline/harmony-tools](https://github.com/Aryan-Misra/vocal-production-pipeline/tree/main/harmony-tools) |
 | **Parallel Vocal Harmony Pipeline** | Parallel pitch tracking, DTW alignment and PSOLA. 71.8x faster on an H100 GPU and 11.2x faster on 28 CPU cores, with output bit-identical to the serial version. | C++, CUDA, OpenMP, MPI, Slurm | [hpds-parallel-harmony](https://github.com/Aryan-Misra/hpds-parallel-harmony) |
 | **Spotify Song Popularity Prediction** | Leak-free nested cross-validation on 81K songs. Gradient boosting reached 0.85 ROC-AUC on a held-out test set. | pandas, scikit-learn, SciPy | [spotify-popularity-prediction](https://github.com/Aryan-Misra/spotify-popularity-prediction) |
-| **GPU K-Nearest Neighbors** | Four CUDA kernel designs plus multi-GPU MPI, benchmarked on A100, H100 and V100 GPUs. A CPU version uses OpenMP and MPI. | CUDA, MPI, OpenMP | Course assignment, code available on request |
+| **GPU K-Nearest Neighbors** | Four CUDA kernel designs plus multi-GPU MPI, benchmarked on A100, H100 and V100 GPUs. A CPU version uses OpenMP and MPI. | CUDA, MPI, OpenMP | [knn-parallel-cuda](https://github.com/Aryan-Misra/knn-parallel-cuda) |
 
 ## Skills
 Python, C/C++, CUDA, Java · PyTorch, scikit-learn, pandas, NumPy, SciPy · MPI, OpenMP, Slurm/HPC, Git, Linux, LaTeX · librosa, Praat/Parselmouth, pitch tracking, DTW, PSOLA · Ableton Live
